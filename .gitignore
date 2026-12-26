@@ -1,0 +1,15 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# The competition dataset, and everything made from it row by row: never commit
+data/
+*.csv
+*.xlsx
